@@ -1,4 +1,3 @@
-Data Analytics Project Showcasing Asia Cup Analysis using Power bi
 Data Analytics Project Showcasing Asia Cup Cricket Analysis using Power BI
 
 # 🏏 Asia Cup Cricket Analysis
