@@ -1,0 +1,27 @@
+Problem Statement
+The Asia Cup is a prestigious cricket tournament currently will get organised soon. 
+There is a need for a comprehensive and insightful data analysis report to be created using 
+Power BI that can serve as a historical archive and a real-time performance tracker.
+
+The report should cater to two primary audiences:
+General Cricket Fans and Journalists: They require a high-level overview of tournament history,
+key records, and team performance trends.
+Statisticians and Pundits: They need a detailed, granular view of specific rivalries and 
+performance correlations to inform their analysis.
+
+The core objectives of this project are:
+ - To create a visually appealing and easy-to-navigate Power BI dashboard that presents 
+historical Asia Cup match data.
+ - To identify and visualize key performance indicators (KPIs) such as total wins, 
+most successful teams, and top individual records.
+ - To establish and visualize correlations between different variables 
+(e.g., batting first vs. winning, home advantage, etc.) and provide clear, concise inferences from the data.
+ - To dedicate a separate, detailed section or "story" specifically for the India vs. Pakistan 
+rivalry, providing a head-to-head analysis of their matches.
+ - To ensure the entire project is documented and structured professionally, 
+following best practices for a GitHub repository submission.
+
+The final deliverable is not the Power BI report itself but a complete project plan, 
+framed as an assignment, with all the necessary guidelines to successfully create and 
+submit such a report on GitHub, ensuring proper data visualization, clear titles, and 
+accurate alignments.
